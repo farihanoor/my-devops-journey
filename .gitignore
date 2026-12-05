@@ -1,0 +1,25 @@
+# Secrets: never commit these
+*.pem
+*.key
+.env
+credentials
+.aws/
+kubeconfig
+*.kubeconfig
+
+# Terraform working files and state (state can contain secrets)
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+
+# Python
+__pycache__/
+venv/
+.venv/
+
+# Editor and OS files
+.vscode/
+Thumbs.db
+.DS_Store
+private/

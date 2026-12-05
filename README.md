@@ -2,7 +2,7 @@
 
 Hands-on DevOps learning log: 158 videos, a lab for every one, 8 networking labs and an end-to-end CI/CD project, from December 2026 to February 2027.
 
-**About me:** IT support at TELUS Digital, moving into cloud and DevOps.
+**About me:** Currently working as IT support analyst, moving into cloud and DevOps.
 AWS Solutions Architect – Associate · Terraform Associate · AZ-900 · Security+
 
 ## Featured projects

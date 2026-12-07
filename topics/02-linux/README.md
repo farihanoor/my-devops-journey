@@ -40,7 +40,7 @@ They share the same core, so a shell script written on Ubuntu usually also works
 A package manager installs, upgrades and removes software from trusted online repositories. Ubuntu's package manager is **apt** (Red Hat uses dnf/yum). If a package isn't in apt, I can download it with `curl` or `wget`.
 
 ## Labs
-| Lab | File | What it does |
+| Linux basics in WSL | [linux-cheatsheet.md](linux-cheatsheet.md) | Ran pwd, ls -la, cd, mkdir, touch, cat, echo and man in WSL Ubuntu, and started my cheatsheet || Lab | File | What it does |
 |---|---|---|
 | Linux basics in WSL | [linux-cheatsheet.md](linux-cheatsheet.md) | Practised navigation, files and apt |
 

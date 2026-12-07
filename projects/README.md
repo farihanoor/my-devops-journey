@@ -21,3 +21,7 @@ Hands-on projects I built while learning. Each one links to its code and notes.
 | 15 | AIOps log analysis | Python, AI | 10 | ⬜ |
 
 **Capstone:** devops-cicd-project: GitHub Actions → Docker → Kubernetes → Argo CD, with Prometheus/Grafana monitoring *(link added when the repo is created)*
+
+
+## Planned after the course
+* **AI SRE agent:** gets alerts from Prometheus, opens a Slack channel and a Jira ticket, adds the right people and docs, and writes a root cause summary. Deployed on Kubernetes with private networking, RBAC and monitoring.

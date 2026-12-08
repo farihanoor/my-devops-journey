@@ -1,8 +1,12 @@
 # Linux cheatsheet
 
-My quick reference for Linux commands. I add to it as I learn.
+My quick reference for Linux, organised in the order I learned each topic.
 
-## Navigation
+**Lessons:** [1. Fundamentals](#lesson-1-fundamentals) · [2. Folder structure](#lesson-2-folder-structure) · 3. Users, files and vi · 4. File permissions · 5. Processes, monitoring, networking and disks
+
+## Lesson 1: Fundamentals
+
+### Navigation
 | Command | What it does | Example |
 |---|---|---|
 | `pwd` | Show which folder I'm in | `pwd` |
@@ -12,7 +16,7 @@ My quick reference for Linux commands. I add to it as I learn.
 | `cd ..` | Go up one folder | `cd ..` |
 | `cd ~` | Go to my home folder | `cd ~` |
 
-## Files and folders
+### Files and folders
 | Command | What it does | Example |
 |---|---|---|
 | `mkdir <name>` | Create a folder | `mkdir notes` |
@@ -21,7 +25,7 @@ My quick reference for Linux commands. I add to it as I learn.
 | `mv <from> <to>` | Move or rename a file | `mv day-01.md daily-log/` |
 | `rmdir <folder>` | Delete an empty folder | `rmdir old-folder` |
 
-## Viewing and writing files
+### Viewing and writing files
 | Command | What it does | Example |
 |---|---|---|
 | `cat <file>` | Show what's in a file | `cat README.md` |
@@ -30,13 +34,13 @@ My quick reference for Linux commands. I add to it as I learn.
 | `echo "text" > <file>` | Replace the whole file with this text (careful!) | `echo "new" > test.txt` |
 | `nano <file>` | Edit a file in the terminal | `nano notes.md` |
 
-## Getting help
+### Getting help
 | Command | What it does | Example |
 |---|---|---|
 | `man <command>` | Open the manual for a command (`q` to quit) | `man ls` |
 | `<command> --help` | Short help for a command | `ls --help` |
 
-## Packages (apt)
+### Packages (apt)
 | Command | What it does | Example |
 |---|---|---|
 | `sudo apt update` | Refresh the list of available packages (run first) | `sudo apt update` |
@@ -46,18 +50,40 @@ My quick reference for Linux commands. I add to it as I learn.
 | `apt list --installed` | Show installed packages | `apt list --installed` |
 | `sudo apt autoremove -y` | Remove packages that are no longer needed | `sudo apt autoremove -y` |
 
-## WSL (run these in Windows PowerShell)
+## Lesson 2: Folder structure
+Full notes: [linux-folder-structure.md](linux-folder-structure.md)
+
+### File system and system information
+| Command | What it does | Example |
+|---|---|---|
+| `cd /` | Go to the root of the file system | `cd /` |
+| `ls -ltr` | Detailed list, sorted by time, oldest first | `ls -ltr /etc` |
+| `cat /etc/os-release` | Show the Linux version | `cat /etc/os-release` |
+| `echo $PATH` | Show where Linux looks for commands | `echo $PATH` |
+| `which <command>` | Show where a command is installed | `which ls` |
+
+### User management (first look)
+| Command | What it does | Example |
+|---|---|---|
+| `sudo su -` | Switch to root (`Ctrl + D` to exit) | `sudo su -` |
+| `sudo adduser <name>` | Create a user with a home folder | `sudo adduser testuser` |
+| `su <user>` | Switch to another user | `su testuser` |
+
+## Setup and everyday tools
+
+### WSL (run these in Windows PowerShell)
 | Command | What it does |
 |---|---|
 | `wsl -l -v` | List installed Linux distributions and their WSL version |
 | `wsl --shutdown` | Fully stop WSL (fixes many errors) |
 | `wsl --update` | Update WSL |
 
-## Terminal shortcuts
+### Terminal shortcuts
 | Shortcut | What it does |
 |---|---|
 | `Tab` | Auto-complete a file or folder name |
 | `↑` (up arrow) | Bring back my previous command |
 | `Ctrl + C` | Stop the command that's running |
+| `Ctrl + D` | Exit the current shell or user |
 | `Ctrl + L` or `clear` | Clear the screen |
 | `Ctrl + Shift + V` | Paste into the terminal |

@@ -42,10 +42,16 @@ A pipeline that takes a code change all the way to a running, monitored app on K
 | 14 | E-commerce app on AKS | Multi-service app deployed on managed Kubernetes | Azure Kubernetes Service | 9 | ⬜ |
 | 15 | AIOps log analysis | Python tool that uses AI to analyse application logs | Python, AI | 10 | ⬜ |
 
-## Next: AI SRE agent (after the course)
-An agent that handles the first steps of an incident: when Prometheus fires an alert, it creates a Slack channel and a Jira ticket, adds the right people and docs, and posts an AI-generated root cause summary. Deployed on Kubernetes with least-privilege RBAC, private access and its own monitoring.
+## Next projects
+Five advanced projects I plan to build next, and where each one fits in my plan.
 
-**Status:** ⬜ Planned for February to March 2027
+| # | Project | What it does | Plan | Status |
+|---|---|---|---|---|
+| 1 | Production-ready AI agent | Deploys an agent on Kubernetes with private networking, its own identity, RBAC and monitoring | Part of project 3 (its final week) | ⬜ |
+| 2 | DevSecOps pipeline | Unit tests, code analysis, image scanning, SBOM and policy checks in CI/CD | Built into my capstone above | ⬜ |
+| 3 | AI SRE agent | Turns a Prometheus alert into a Slack incident channel and a Jira ticket, adds the right people and docs, and posts an AI root cause summary | February to March 2027 | ⬜ |
+| 4 | AI cost optimization | Collects Kubernetes usage data and uses an LLM to suggest right-sizing and scaling schedules | March to April 2027 | ⬜ |
+| 5 | AI-powered developer platform | Deploys an app to Kubernetes from its source code with one request: builds the image, generates the manifests, uses Terraform when needed | April to May 2027 | ⬜ |
 
 ## How each project is documented
 Every finished project has its own page with:
@@ -54,4 +60,3 @@ Every finished project has its own page with:
 * **How to run it:** the commands
 * **Screenshots:** proof it works (saved in `assets/`)
 * **What I learned:** including what went wrong and how I fixed it
-

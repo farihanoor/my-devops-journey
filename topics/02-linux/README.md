@@ -39,8 +39,12 @@ They share the same core, so a shell script written on Ubuntu usually also works
 ### Package managers
 A package manager installs, upgrades and removes software from trusted online repositories. Ubuntu's package manager is **apt** (Red Hat uses dnf/yum). If a package isn't in apt, I can download it with `curl` or `wget`.
 
+### Folder structure
+See [Linux folder structure](linux-folder-structure.md): what every top-level folder is for, the prompt, and how `PATH` works.
+
 ## Labs
 
 | Lab | File | What it does |
 |---|---|---|
 | Linux basics in WSL | [linux-cheatsheet.md](linux-cheatsheet.md) | Ran pwd, ls -la, cd, mkdir, touch, cat, echo and man in WSL Ubuntu, and started my cheatsheet |
+| Linux folder structure | [linux-folder-structure.md](linux-folder-structure.md) | Explored /, /etc, /var/log, /home, /opt, /mnt and PATH in WSL Ubuntu |

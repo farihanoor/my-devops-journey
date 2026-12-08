@@ -32,3 +32,30 @@ Because every step was manual and handed between teams, a release could take 10 
 ### How I'd introduce myself 
 "I work in IT support, where I troubleshoot systems and help keep services running. I hold the AWS Solutions Architect – Associate, Terraform Associate, AZ-900 and Security+ certifications, and I'm building hands-on DevOps skills: automation, CI/CD, containers, Kubernetes and monitoring. My support background means I'm used to handling incidents and thinking about reliability, which is what monitoring and observability are about."
 
+### Software Development Life Cycle (SDLC)
+SDLC is the standard process the software industry follows to design, develop and test software. The goal is to deliver a high quality product. Every company follows it, whether they run on cloud or on premises.
+
+It is drawn as a circle because the whole cycle repeats for every new feature.
+
+Example: an online clothing store that only sells men's and women's clothes decides to add a kids' section.
+
+**The 6 stages**
+1. **Planning:** gather requirements from customers. Usually done by a business analyst or product owner. Example: how many customers want kids' clothes, and for which age range? If nobody is interested, the idea can be dropped here.
+2. **Defining:** write the requirements up clearly in an SRS (Software Requirement Specification) document, with the data collected in planning.
+3. **Designing:** senior engineers or an architect create the design.
+   * **HLD (high level design):** the overall system. Should it scale (more traffic at Christmas)? Be highly available? Which database? How many replicas?
+   * **LLD (low level design):** the details. Which modules and functions to use, what arguments each function takes and what it returns.
+4. **Building:** developers write the code from the design and Jira stories, get it reviewed by teammates, then push it to Git.
+5. **Testing:** the code is deployed to a staging or test server, and the QE (quality engineering) team tests it.
+6. **Deployment:** if testing passes, the app is promoted to the production server, where customers use it.
+
+**Where DevOps fits**
+* A DevOps engineer focuses on the last 3 stages: **building, testing and deployment**.
+* The job is to automate these stages so the code goes from Git to production without manual steps. More automation means faster, more reliable delivery.
+* A DevOps engineer doesn't build, test or deploy by hand. They write the automation that does it.
+
+**Agile:** most companies run the SDLC in short sprints. A small piece of work goes through all 6 stages, then the next piece starts, instead of finishing all the planning first.
+
+**Mindset:** when learning any tool, ask "how would this improve my organization's delivery?" A popular tool isn't always the right fit, and a DevOps engineer should be able to recommend against it.
+
+**My interview answer:** "The SDLC stages are planning, defining, designing, building, testing and deployment. As a DevOps engineer, I focus on automating and improving the building, testing and deployment stages."

@@ -28,6 +28,8 @@ AWS Solutions Architect – Associate · Terraform Associate · AZ-900 · Securi
 - `topics/`: notes and lab code for each tool
 - `daily-log/`: what I did each day
 - `troubleshooting.md`: errors I hit and how I fixed them
+- `cheatsheets.md`: quick-reference commands for every tool, with links to each cheatsheet
 
 ## Tools
 Linux · Bash · Python · Git · Docker · Kubernetes · Terraform · Ansible · Jenkins · GitHub Actions · Prometheus · Grafana · AWS · Azure
+

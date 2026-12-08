@@ -47,7 +47,7 @@ Five advanced projects I plan to build next, and where each one fits in my plan.
 
 | # | Project | What it does | Plan | Status |
 |---|---|---|---|---|
-| 1 | Production-ready AI agent | Deploys an agent on Kubernetes with private networking, its own identity, RBAC and monitoring | Part of project 3 (its final week) | ⬜ |
+| 1 | Production-ready AI agent | Deploys an agent on Kubernetes with private networking, its own identity, RBAC and monitoring | Part of the AI SRE agent project (its final week) | ⬜ |
 | 2 | DevSecOps pipeline | Unit tests, code analysis, image scanning, SBOM and policy checks in CI/CD | Built into my capstone above | ⬜ |
 | 3 | AI SRE agent | Turns a Prometheus alert into a Slack incident channel and a Jira ticket, adds the right people and docs, and posts an AI root cause summary | February to March 2027 | ⬜ |
 | 4 | AI cost optimization | Collects Kubernetes usage data and uses an LLM to suggest right-sizing and scaling schedules | March to April 2027 | ⬜ |

@@ -46,5 +46,5 @@ See [Linux folder structure](linux-folder-structure.md): what every top-level fo
 
 | Lab | File | What it does |
 |---|---|---|
-| Linux basics in WSL | [linux-cheatsheet.md](linux-cheatsheet.md) | Ran pwd, ls -la, cd, mkdir, touch, cat, echo and man in WSL Ubuntu, and started my cheatsheet |
-| Linux folder structure | [linux-folder-structure.md](linux-folder-structure.md) | Explored /, /etc, /var/log, /home, /opt, /mnt and PATH in WSL Ubuntu |
+| Linux basics in WSL | [lab-01-linux-basics.md](labs/lab-01-linux-basics.md) | Ran pwd, ls -la, cd, mkdir, touch, cat, echo and man in WSL Ubuntu, and started my cheatsheet |
+| Linux folder structure | [lab-02-folder-structure.md](labs/lab-02-folder-structure.md) | Explored /, /etc, /var/log, /home, /opt, /mnt and PATH in WSL Ubuntu |
